@@ -1,0 +1,14 @@
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\bin\Debug\net10.0\WordFrequencyApp.exe
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\bin\Debug\net10.0\WordFrequencyApp.deps.json
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\bin\Debug\net10.0\WordFrequencyApp.runtimeconfig.json
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\bin\Debug\net10.0\WordFrequencyApp.dll
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\bin\Debug\net10.0\WordFrequencyApp.pdb
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.AssemblyInfoInputs.cache
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.AssemblyInfo.cs
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.csproj.CoreCompileInputs.cache
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.dll
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\refint\WordFrequencyApp.dll
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.pdb
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\WordFrequencyApp.genruntimeconfig.cache
+C:\Users\Md Shamim\Downloads\WordFrequencyApp\obj\Debug\net10.0\ref\WordFrequencyApp.dll
